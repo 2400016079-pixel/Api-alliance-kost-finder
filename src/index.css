@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-@plugin "tailwindcss-animate"; /* <--- Baris ini WAJIB ada untuk Tailwind v4 */
+@plugin "tailwindcss-animate";
 
 @layer base {
   :root {
@@ -104,4 +104,9 @@
   body {
     @apply bg-background text-foreground;
   }
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden;
 }

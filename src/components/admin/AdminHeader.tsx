@@ -1,15 +1,6 @@
 import { useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
-import { 
-  LayoutDashboard, 
-  Bed, 
-  Users, 
-  LogOut, 
-  Menu, // Ikon garis tiga
-  X,    // Ikon silang (tutup)
-  Bell, 
-  Search 
-} from "lucide-react";
+import {LayoutDashboard, Bed, Users, LogOut, Menu, X,    Bell, Search} from "lucide-react";
 import { useAuth } from "../hooks/useAuth"; 
 
 interface AdminHeaderProps {
